@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">Hi there, I'm Keerthishree D 👋</h1>
 
-<!--
-**keerthishree0107/keerthishree0107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">B.Tech Artificial Intelligence & Data Science Student</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Turning ideas into logic and logic into solutions.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌱 About Me
+
+- 🎓 First-year B.Tech AI & Data Science student.
+- 💻 Interested in Artificial Intelligence, Machine Learning and Software Development.
+- 🚀 Currently learning C++ and strengthening my programming fundamentals.
+- 🧠 Curious about technology and passionate about continuous learning.
+- ✨ Believe in learning, building and growing every day.
+
+### 🛠️ Tech Interests
+
+- Programming: C++, Python
+- Database: SQL
+- Exploring: AI, ML & Software Development
+
+### 🎯 My Goals
+
+- Strengthen my problem-solving skills.
+- Build meaningful projects.
+- Explore emerging technologies.
+- Grow as a developer, one step at a time.
+
+---
+
+### 📫 Connect With Me
+
+- LinkedIn: [Let's Connect](https://www.linkedin.com/in/keerthishree01/)
+
+---
+
+<p align="center">
+  <b>Learning Today • Building Tomorrow 🚀</b>
+</p>
